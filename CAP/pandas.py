@@ -73,3 +73,14 @@ prices_df["rolling_7_mean"] = (
     prices_df.groupby("ticker")["close"]
     .transform(lambda s: s.rolling(window=7).mean())
 )
+
+
+here are the qs 
+
+What's the difference between .loc and .iloc, including whether the end of a slice is included?
+
+.loc locates by lable and .iloc locates with integer posetion for ex like id (primary key )
+
+What's the difference between an inner join and a left join, and which would you use for question 12?
+
+a inner join keep the records with matching and the left join keeps all the records 

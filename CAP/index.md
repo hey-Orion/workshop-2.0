@@ -1,6 +1,6 @@
-What's the difference between .loc and .iloc, including whether the end of a slice is included?
+Why is def add(item, bucket=[]) a bug, and what's the fix?
 
 
 
-What's the difference between an inner join and a left join, and which would you use for question 12?
+Why would you use a generator instead of a list when processing a large file?
 
