@@ -163,3 +163,12 @@ select code
     ) as moving_avg_7d
 from prices
 order by ticker, trade_date;
+
+here are the qs
+What's the difference between WHERE and HAVING?
+
+where filters before grouping and having filters after grouping 
+
+What's the difference between ROW_NUMBER, RANK and DENSE_RANK?
+
+dont know the answer 
