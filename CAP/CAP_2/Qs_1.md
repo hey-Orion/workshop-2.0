@@ -21,3 +21,4 @@ Dataflow Sentinel: Walk me through the architecture in 5 minutes (Bronze to Silv
 ETL vs ELT: When would you pick ELT over ETL?
 
 Lake / warehouse / lakehouse: What problem does a lakehouse solve?
+
