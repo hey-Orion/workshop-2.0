@@ -24,7 +24,7 @@ left join employees e on d.dept_id = e.dept_id
 group by d.dept_id, d.dept_name
 having count(e.emp_id) > 3;
 
-SELECT disitnct salary code 
+SELECT distinct salary code 
 from employees
 order by salary desc 
 limit 1 offset 1;

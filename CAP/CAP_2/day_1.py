@@ -76,7 +76,6 @@ def are_anagrams(s1: str, s2: str) -> bool:
 
     return True
 
-
 # Example
 print(are_anagrams("listen", "silent"))  # True
 print(are_anagrams("rat", "car"))         # False
