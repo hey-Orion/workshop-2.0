@@ -10,6 +10,7 @@
 **More common in India**
 - HackerEarth, Mercer Mettl, iMocha, AMCAT, TCS iON.
 
+
 **More common in EU/UK**
 - Teams and Google Meet at larger firms, and Zoom at startups.
 - Take-home tasks sent by email or shared as a GitHub repo, more often than timed online tests.
