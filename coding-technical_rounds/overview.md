@@ -147,8 +147,6 @@
 - "How do you measure the success of a feature?"
 - "Which metrics for an e-commerce app?"
 
-# Removed from the list
-- PyTorch (for machine learning roles only)
 
 # Learning order
 1. SQL and Python basics (the filters).
