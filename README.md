@@ -7,7 +7,7 @@ This repository serves as my coding playground where I experiment with new conce
 ### 🎯 What's Inside
 
 - Practice exercises
-- projects
+- Practice projects
 - Programming challenges
 - Small experiments and prototypes
 - Miscellaneous code snippets
