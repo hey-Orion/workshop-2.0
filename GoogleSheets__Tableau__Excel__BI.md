@@ -41,6 +41,7 @@
 28. "Find duplicate customers across two sheets."
 29. "A report shows wrong totals. How do you find the cause?"
 
+
 # Google Sheets
 
 1. Excel vs Google Sheets: key differences?
@@ -55,6 +56,7 @@
 10. What are data validation and conditional formatting for?
 11. How do you connect Sheets to other data (Apps Script, connected sheets, BigQuery)? (idea only)
 12. When would you choose Sheets over Excel?
+
 
 # Power BI
 
@@ -95,6 +97,7 @@
 24. "A number on the dashboard doesn't match the source. How do you debug it?"
 25. "The report is slow. What do you do?"
 
+
 # Tableau
 
 **Basics**
@@ -128,6 +131,7 @@
 18. "Build a dashboard showing sales by region and trend over time."
 19. "Show each customer's contribution to total sales" (a LOD or percent-of-total question).
 20. "The dashboard is slow. What do you do?"
+
 
 # Across all four
 1. Excel vs Power BI vs Tableau: when do you use each?
