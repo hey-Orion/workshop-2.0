@@ -58,4 +58,3 @@
 ## 5. Honest-gap questions
 41. "Have you worked with Spark, Kafka or the cloud in production?"
 42. "What do you not know yet, and how are you learning it?"
-
