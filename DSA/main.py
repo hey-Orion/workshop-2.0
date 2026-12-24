@@ -50,3 +50,20 @@ if result:
     print("found_fast")
 else:
     print("NOne")
+
+
+nums = [12, 54, 23, 54, 23, 234]
+
+nums.append(100)
+
+nums.pop(0)
+
+print(nums[1:4])
+print(nums[::-1])
+
+
+for num in nums:
+    print(num)
+
+for i in range(len(nums)):
+    print(nums[i])
