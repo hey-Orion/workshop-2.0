@@ -3,8 +3,7 @@ def find_paper(papers, name):
         return True 
     return False 
 
-papers = ["aisha", "arjun", "claire", "devon", "elena", "farah", "hannah", "liam", "mateo", "zoe"
-]
+papers = ["aisha", "arjun", "claire", "devon", "elena", "farah", "hannah", "liam", "mateo", "zoe"]
 
 search_name = "zoe"
 
