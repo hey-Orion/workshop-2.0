@@ -68,3 +68,70 @@ def max_list(nums: list[int]) -> int:
             best = x 
     return best 
 
+def second_largest(nums: list[int]) -> int | None:
+    first = second = None 
+    for x in nums:
+        if first is None or x > first:
+            second = first
+            first = x 
+        elif x !=first and (second is None or x > second):
+            second = x 
+    return second
+
+def min_list(nums: list[int]) -> int:
+    best = nums[0]
+    for x in nums[1:]:
+        if x < best:
+            best = x 
+    return best 
+
+def reverse_list(nums: list[int]) -> list[int]:
+    return nums[::-1]
+
+def even_nums(nums: list[int]) -> list[int]:
+    return [x for x in nums if x % 2 == 0]
+
+def dedup_list(nums: list[int]) -> list[int]:
+    seen: set[int] = set()
+    out: list[int] = []
+    for x in nums:
+        if x not in seen:
+            seen.add(x)
+            out.append(x)
+    return out 
+
+def count_elements(nums: list[int]) -> dict[int, int]:
+    return dict(Counter(nums))
+
+def rotate_right(nums: list[int], k: int) -> list[int]:
+    if not nums:
+        return []
+    k %= len(nums)
+    return nums[-k:] + nums[:-k] if k else nums[:]
+
+def marge_sorted(a: list[int], b: list[int]) -> list[int]:
+    i = j = 0
+    out: list[int] = []
+    while i < len(a) and j < len(b):
+        if a[i] <= b[j]:
+            out.append(a[i])
+            i += 1 
+        else:
+            out.append(b[j])
+            j += 1 
+    out.extend(a[i:])
+    out.extend(b[j:])
+    return out 
+
+def flatten(nested: list[list[int]]) -> list[int]:
+    return [x for sub in nested for x in sub]
+
+def missing_num(nums: list[int]) -> int:
+    n = len(nums) + 1 
+    expected = n * (n + 1) // 2 
+    return expected - sum(nums)
+
+def move_zero(nums: list[int]) -> list[int]:
+    out = [x for x in nums if x != 0]
+    out.extend([0]) * (len(nums)) - len(out())
+    return out 
