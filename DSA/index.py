@@ -43,4 +43,28 @@ def most_freq_char(s: str) -> str | None:
     freq = Counter(s)
     return max(freq, key=freq.get)
 
-    
+def dedup_chars(s: str) -> str:
+    seen: set[str] = set()
+    out: list[str] = []
+    for ch in s:
+        if ch not in seen:
+            seen.add(ch)
+            out.append(ch)
+    return "".join(out)
+
+def is_all_digits(s: str) -> bool:
+    return s.isdigit()
+
+def sum_list(nums: list[int]) -> int:
+    total = 0
+    for x in nums:
+        total += x 
+    return total
+
+def max_list(nums: list[int]) -> int:
+    best = nums[0]
+    for x in nums[1:]:
+        if x > best:
+            best = x 
+    return best 
+
