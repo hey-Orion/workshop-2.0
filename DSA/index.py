@@ -135,3 +135,4 @@ def move_zero(nums: list[int]) -> list[int]:
     out = [x for x in nums if x != 0]
     out.extend([0]) * (len(nums)) - len(out())
     return out 
+
