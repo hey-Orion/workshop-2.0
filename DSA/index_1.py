@@ -45,3 +45,37 @@ def most_freq_char(s: str) -> str | None:
 
 
 
+def dedup_chars(s: str) -> str:
+    seen: set[str] = set()
+    out: list[str] = []
+    for ch in s:
+        if ch not in seen:
+            seen.add(ch)
+            out.append(ch)
+    return "".join(out)
+
+def all_nums(s: str) -> bool:
+    return s.isdigit()
+
+def sum(nums: list(int)) -> int:
+    total = 0 
+    for num in nums:
+        total += num 
+    return total
+
+def max_list(nums: list[int]) -> int:
+    best = nums[0]
+    for x in nums:
+        if x > best:
+            best = x 
+    return best 
+
+def second_largest(nums: list[int]) -> int | None:
+    first = second = None
+    for x in nums:
+        if first is None or x > first:
+            second = first
+        elif x !=first and (second is None or x > second):
+            second = x 
+    return second
+

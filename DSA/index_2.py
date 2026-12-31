@@ -43,6 +43,9 @@ def most_freq_char(s: str) -> str | None:
     freq = Counter(s)
     return max(freq, key=freq.get)
 
+
+
+
 def dedup_chars(s: str) -> str:
     seen: set[str] = set()
     out: list[str] = []
