@@ -42,3 +42,6 @@ def most_freq_char(s: str) -> str | None:
         return None 
     frequent = Counter(s)
     return max(frequent, key=frequent.get)
+
+
+
