@@ -23,3 +23,8 @@ print(nums)
 
 
 print(find_2_numbers(nums, 21))
+
+
+def clean(names):
+    left = 0 
+    for right in range()
