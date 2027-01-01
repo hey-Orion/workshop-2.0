@@ -57,7 +57,7 @@ def dedup_chars(s: str) -> str:
 def all_nums(s: str) -> bool:
     return s.isdigit()
 
-def sum(nums: list(int)) -> int:
+def sum(nums: list[int]) -> int:
     total = 0 
     for num in nums:
         total += num 
@@ -79,3 +79,29 @@ def second_largest(nums: list[int]) -> int | None:
             second = x 
     return second
 
+def min_list(nums: list[int]) -> int:
+    best = nums[0]
+    for x in nums[1:]:
+        if x < best:
+            best = x 
+    return best 
+
+def reverse_list(nums: list[int]) -> list[int]:
+    return nums[::-1]
+
+def even_nums(nums: list[int]) -> list[int]:
+    return [x for x in nums if x % 2 == 0]
+
+def dedup_chars(nums: list[int]) -> list[int]:
+    seen: set[int] = set()
+    out: list[int] = []
+    for x in nums:
+        if x not in seen:
+            seen.add(x)
+            out.append(x)
+    return out 
+
+def count_elements(nums: list[int]) -> dict[int, int]:
+    return dict(Counter(nums))
+
+    
